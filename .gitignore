@@ -1,0 +1,8 @@
+node_modules/
+coverage/
+dist/
+main.js
+main.js.map
+.skill-staging/
+.DS_Store
+*.tsbuildinfo

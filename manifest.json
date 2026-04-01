@@ -1,0 +1,10 @@
+{
+	"id": "task-block-mover",
+	"name": "Task Block Mover",
+	"version": "0.1.0",
+	"minAppVersion": "1.8.10",
+	"description": "Move markdown task blocks from the active note to another note in the vault.",
+	"author": "Greg Allen",
+	"authorUrl": "https://github.com/gregallen",
+	"isDesktopOnly": false
+}
